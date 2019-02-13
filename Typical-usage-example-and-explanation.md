@@ -75,6 +75,8 @@ public class BecomeTrapController : CharaCustomFunctionController
     // OnReload is fired whenever the character's state needs to be updated.
     // This might be beacuse the character was just loaded into the game, 
     // was replaced with a different character, etc.
+    // Use this method instead of Awake and Start. It will always get called
+    // before other methods, but after the character is in a usable state.
     // WARNING: Make sure to completely reset your state in this method!
     //          Assume that all of your variables are no longer valid!
     protected override void OnReload(GameMode currentGameMode)
