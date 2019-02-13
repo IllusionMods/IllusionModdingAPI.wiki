@@ -44,8 +44,10 @@ Usually you will want to make a method that can figure out what character the fi
 ```c#
 private static BecomeTrapController GetController(Player player)
 {
-    // Controllers are added to the character's root gameobject
-    return player?.chaCtrl?.gameObject.GetComponent<BecomeTrapController>();
+    // Controllers are added to the character's root gameobject.
+    return player?.chaCtrl?.gameObject
+        // It's safe to assume that if a ChaCtrl exists then all controllers have been added already.
+        .GetComponent<BecomeTrapController>();
 }
 ```
 
@@ -177,7 +179,8 @@ public class BecomeTrapGui : BaseUnityPlugin
     // An easy way to get the controller
     private static BecomeTrapController GetMakerController()
     {
-        return MakerAPI.GetCharacterControl().gameObject.GetComponent<BecomeTrapController>();
+        return MakerAPI.GetCharacterControl().gameObject
+            .GetComponent<BecomeTrapController>();
     }
 
     private void RegisterCustomSubCategories(object sender, RegisterSubCategoriesEvent e)
