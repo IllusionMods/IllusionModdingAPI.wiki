@@ -160,7 +160,8 @@ public class BecomeTrapGui : BaseUnityPlugin
     private void Start()
     {
         // This event is fired every time the character maker is being loaded.
-        // If user quits and re-enters maker it will be fired again!
+        // If user quits maker all of your registered controls will be destroyed.
+        // This event will be fired to register the controls again next time maker opens.
         MakerAPI.RegisterCustomSubCategories += RegisterCustomSubCategories;
         
         // This event is fired every time a character card is loaded inside maker.
