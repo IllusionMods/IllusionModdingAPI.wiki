@@ -30,7 +30,8 @@ public partial class BecomeTrap : BaseUnityPlugin
         HarmonyInstance.Create(GUID).PatchAll(typeof(BecomeTrap.Hooks));
         
         // Register your logic that depends on a character.
-        // The GUID will be used as the ID of extended data saved to character
+        // A new instance of this component will be added to ALL characters in the game.
+        // The GUID will be used as the ID of the extended data saved to character
         // cards, scenes and game saves, so make sure it's unique and do not change it!
         CharacterApi.RegisterExtraBehaviour<BecomeTrapController>(GUID);
     }
