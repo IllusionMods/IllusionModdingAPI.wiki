@@ -183,7 +183,11 @@ public class BecomeTrapGui : BaseUnityPlugin
         {
             // Add a toggle control at the bottom of the Parameter/Character screen.
             // If you want to make a custom setting screen, use e.AddSubCategory
-            _toggleEnabled = e.AddControl(new MakerToggle(MakerConstants.Parameter.Character, "Character is a trap or a futa (changes gameplay)", this));
+            _toggleEnabled = new MakerToggle(
+                MakerConstants.Parameter.Character,
+                "Character is a trap or a futa (changes gameplay)", 
+                this)
+            e.AddControl(_toggleEnabled);
             
             // Subscribe to the value changed event of the toggle we just added
             // and forward the new value to the controller.
