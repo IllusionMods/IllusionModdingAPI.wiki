@@ -50,7 +50,7 @@ private static BecomeTrapController GetController(Player player)
 ```
 
 ### BecomeTrapController.cs
-This class is a controller of your custom function. This controller is loaded on all characters spawned into the game and provides many useful methods that abstract away the nasty hooks needed to figure out when a character is changed or how to save and load your custom data to the character card.
+This class is a controller of your custom function. This controller is a MonoBehaviour that is added to ALL characters spawned into the game. It provides many useful methods that abstract away the nasty hooks needed to figure out when a character is changed or how to save and load your custom data to the character card.
 ```c#
 public class BecomeTrapController : CharaCustomFunctionController
 {
