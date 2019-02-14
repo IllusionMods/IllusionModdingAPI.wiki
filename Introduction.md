@@ -1,4 +1,4 @@
-**KKAPI** (referred to as "the API" from now on) is split into multiple parts based on what each part controls.
+**KKAPI** (also referred to as "the API") is split into multiple parts based on what each part controls.
 - **KoikatuAPI** provides overall information about the game and the API itself, and gives some useful tools like synchronization of threads or checking if required plugins are installed.
 - **MakerAPI** provides a way to add custom items to the in-game Character Maker, and gives useful methods for interfacing with the maker.
 - **StudioAPI** provides a way to add custom menu items to CharaStudio, and gives useful methods for interfacing with the studio.
