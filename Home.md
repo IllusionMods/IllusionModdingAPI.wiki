@@ -12,3 +12,4 @@ KKAPI is a project that aims to make creating mods for Kokatsu! easier and less 
 1. Basic construction of the API is [explained in the introduction](https://github.com/ManlyMarco/KKAPI/wiki/Introduction).
 1. A short tutorial on how the API can be used to make a plugin [can be found here](https://github.com/ManlyMarco/KKAPI/wiki/Typical-usage-example-and-explanation).
 1. [Code reference can be found here.](https://github.com/ManlyMarco/KKAPI/blob/master/doc/Home.md)
+1. You can get help with using this API on the [Koikatsu! discord server](https://discord.gg/urDt8CK).
