@@ -8,4 +8,7 @@ KKAPI is a project that aims to make creating mods for Kokatsu! easier and less 
 * [KKABMX](https://github.com/ManlyMarco/KKABMX) - Uses a lot of runtime-generated maker UI elements, fairly complex.
 
 ### Getting started
-You can get started by downloading the latest [release](https://github.com/ManlyMarco/KKAPI/releases) and reading the [introduction](https://github.com/ManlyMarco/KKAPI/wiki/Introduction).
+1. First of all, [download the latest release](https://github.com/ManlyMarco/KKAPI/releases).
+1. Basic construction of the API is [explained in the introduction](https://github.com/ManlyMarco/KKAPI/wiki/Introduction).
+1. A short tutorial on how the API can be used to make a plugin [can be found here](https://github.com/ManlyMarco/KKAPI/wiki/Typical-usage-example-and-explanation).
+1. [Code reference can be found here.](https://github.com/ManlyMarco/KKAPI/blob/master/doc/Home.md)
