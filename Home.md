@@ -1,5 +1,5 @@
 ### Introduction
-KKAPI is a project that aims to make creating mods for Kokatsu! easier and less bug-prone. It abstracts away a lot of the complexity of hooking the game save/load logic, of creating interface elements at runtime, and many other. All this while supplying many useful methods and tools.
+KKAPI is a project that aims to make creating mods for Kokatsu! easier and less bug-prone. It abstracts away a lot of the complexity of hooking the game save/load logic, creating interface elements at runtime, and many other tasks. All this while supplying many useful methods and tools.
 
 ### Here are some mods that use KKAPI:
 * [Koikatu Overlay Mods](https://github.com/ManlyMarco/Koikatu-Overlay-Mods) - Uses many different features like saving to coordinates, partial load toggles, advances maker interface elements, using Windows Open File dialogs, etc.
