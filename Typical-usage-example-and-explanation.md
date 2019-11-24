@@ -1,4 +1,4 @@
-Here's a structure of a typical plugin using KKAPI to add a new functionality to a character. We will use BecomeTrap as an example, you can see all source code from this page [here](https://github.com/ManlyMarco/KK_BecomeTrap/).
+Here's a structure of a typical plugin using KKAPI to add a new functionality to a character. We will use BecomeTrap as an example, you can see all source code from this page [here](https://github.com/ManlyMarco/IllusionTrapMods/tree/master/KK_BecomeTrap/).
 
 This is just an example of what worked well for me. You can use a different setup, but you will need to at least split out the controller.
 
@@ -12,7 +12,7 @@ These are all of the classes that the plugin uses. This structure allows separat
 - BecomeTrapGui.cs
 
 ### BecomeTrap.cs
-This is the "glue" logic. It acts as an entry point of the plugin and takes care of registering the plugin and checking of dependencies or incompatibilities. Slightly simplified code below.
+This is the "glue" logic. It acts as an entry point of the plugin and takes care of registering the plugin and checking of dependencies or incompatibilities.
 ```c#
 // Specify this as a plugin that gets loaded by BepInEx
 [BepInPlugin(GUID, "Koikatsu: Become Trap", Version)]
