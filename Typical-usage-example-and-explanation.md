@@ -191,27 +191,29 @@ public class BecomeTrapGui
     private static void RegisterCustomSubCategories(object sender, RegisterSubCategoriesEvent e)
     {
         // Only work in male maker
-        if (MakerAPI.GetMakerSex() == 0)
-        {
-            // Category to add our controls under. If you want to make a custom setting category/tab, use e.AddSubCategory
-            var category = MakerConstants.Parameter.Character;
+        if (MakerAPI.GetMakerSex() != 0) return;
 
-            // Add a toggle control at the bottom of the Parameter/Character screen.
-            var isTrap = e.AddControl(new MakerToggle(category, "Character is a trap or a futa (changes gameplay)", BecomeTrap.Instance));
-            // Connect the toggle to our custom function controller.
-            isTrap.BindToFunctionController<BecomeTrapController, bool>(
-                // This gets the value from the controller. This value is then set to our toggle. This runs every time a character is reloaded.
-                (controller) => controller.IsTrap,
-                // This sets the value of your toggle to the controller. This runs every time the value of our toggle changes, usually by user clicking it.
-                (controller, value) => controller.IsTrap = value);
+        // Category to add our controls under. 
+        //If you want to make a custom setting category/tab, use e.AddSubCategory
+        var category = MakerConstants.Parameter.Character;
 
-            // Add a drop down list.
-            var animType = e.AddControl(new MakerDropdown("Idle trap animation", _idleAnimations.Select(x => x.Value).ToArray(), category, 0, BecomeTrap.Instance));
-            animType.BindToFunctionController<BecomeTrapController, int>(
-                // Here we need to do some processing because animations are stored in the controller as strings, while the dropdown uses int index.
-                (controller) => Mathf.Max(0, _idleAnimations.FindIndex(pair => pair.Key == controller.IdleAnimation)),
-                (controller, value) => controller.IdleAnimation = _idleAnimations[value].Key);
-        }
+        // Add a toggle control at the bottom of the Parameter/Character screen.
+        var isTrap = e.AddControl(new MakerToggle(category, "Character is a trap or a futa (changes gameplay)", BecomeTrap.Instance));
+        // Connect the toggle to our custom function controller.
+        isTrap.BindToFunctionController<BecomeTrapController, bool>(
+            // This gets the value from the controller. This value is then set to our toggle. 
+            // This runs every time a character is reloaded.
+            (controller) => controller.IsTrap,
+            // This sets the value of your toggle to the controller. 
+            // This runs every time the value of our toggle changes, usually by user clicking it.
+            (controller, value) => controller.IsTrap = value);
+
+        // Add a drop down list.
+        var animType = e.AddControl(new MakerDropdown("Idle trap animation", _idleAnimations.Select(x => x.Value).ToArray(), category, 0, BecomeTrap.Instance));
+        animType.BindToFunctionController<BecomeTrapController, int>(
+            // Here we need to do some processing because animations are stored in the controller as strings, while the dropdown uses int index.
+            (controller) => Mathf.Max(0, _idleAnimations.FindIndex(pair => pair.Key == controller.IdleAnimation)),
+            (controller, value) => controller.IdleAnimation = _idleAnimations[value].Key);
     }
 }
 ```
