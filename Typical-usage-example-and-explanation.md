@@ -56,8 +56,11 @@ Usually you will want to make a method that can figure out what character the fi
 ```c#
 private static BecomeTrapController GetController(Player player)
 {
+    // Always do a full null check instead of using ? when dealing with GameObjects and Components/MonoBehaviors
+    // https://forum.unity.com/threads/elvis-operator-null-coalescing-operator.433767/
+    if(player == null || player.chaCtrl == null) return null;
     // Controllers are added to the character's root gameobject.
-    return player?.chaCtrl?.gameObject
+    return player.chaCtrl.gameObject
         // It's safe to assume that if a ChaCtrl exists then all controllers have been added already.
         .GetComponent<BecomeTrapController>();
 }
